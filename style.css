@@ -1,0 +1,146 @@
+@font-face {
+    font-family: f1;
+    src: url(./sf-pro-text_regular.woff2);
+}
+@font-face {
+    font-family: f2 ;
+    src: url(./sf-pro-icons_regular.woff2);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#navbar{
+    height: 40px;
+    width: 100%;
+    background-color: rgb(50, 49, 49);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 33px;
+    
+}
+
+#navbar h4{
+    font-size: 14px;
+    color: white;
+    font-weight: 100;
+    font-family:  Helvetica, Arial, sans-serif;
+}
+
+.center1{
+    height: 80%;
+    width: 100%;
+    background-image: url(./appy.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 50px;
+
+}
+
+.center1 h1{
+    color: white;
+    font-size: 52px;
+    font-weight: 600;
+    font-family: f1;
+}
+.center1 h5{
+    color: white;
+    font-size: 25px;
+    font-weight: 300;
+    font-family: f1;
+}
+
+#links{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 25px;
+    
+}
+
+#b1{
+    color: white;
+    background-color: #0071E3;
+    font-size: 18px;
+    font-weight: 300;
+    padding: 13px 22px;
+    border-radius: 50px;
+    border: none;
+}
+
+#b2{
+    color: #0071E3;
+    background-color: transparent;
+    font-size: 18px;
+    font-weight: 300;
+    padding: 13px 22px;
+    border-radius: 50px;
+    border: 2px solid #0071E3;
+}
+#b2:hover{
+    color: white;
+    background-color: #0071E3;
+}
+
+
+
+.center2{
+    height: 80%;
+    width: 100%;
+    background-image: url(./appy2.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 50px;
+    margin: 10px;
+
+}
+
+.center2 h1{
+    color: black;
+    font-size: 52px;
+    font-weight: 600;
+    font-family: f1;
+}
+.center2 h5{
+    color: black;
+    font-size: 25px;
+    font-weight: 300;
+    font-family: f1;
+}
+
+
+.center3{
+    height: 80%;
+    width: 100%;
+    background-image: url(./appy3.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 50px;
+    margin: 10px;
+
+}
+
+.center3 h1{
+    color: black;
+    font-size: 52px;
+    font-weight: 600;
+    font-family: f1;
+}
+.center3 h5{
+    color: black;
+    font-size: 25px;
+    font-weight: 300;
+    font-family: f1;
+}
